@@ -12,8 +12,6 @@ overrides:
   nuxt-component-meta: "0.19.0"
 
 allowBuilds:
-  '@parcel/watcher': false
-  '@swc/core': false
   '@tailwindcss/oxide': true
   better-sqlite3: true
   esbuild: false
@@ -23,9 +21,5 @@ allowBuilds:
   vue-demi: false
 
 minimumReleaseAgeExclude:
-  - '@sanity/preview-url-secret@4.1.0'
-  - '@sanity/visual-editing@5.6.0'
-  - '@sanity/visual-editing-standalone@1.0.2'
-  - '@nuxt/*'
-  - nuxt-nightly
-  - nuxt@4.6.1
+  - env-runner@0.3.13
+  - nitro@3.0.261221-rc
